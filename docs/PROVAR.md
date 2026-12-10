@@ -31,4 +31,4 @@ Guia ràpida per comprovar les funcionalitats obligatòries a l'APK.
 
 ## Dispositiu de prova
 
-- Dispositiu / emulador: _(omple-ho: model i versió d'Android)_
+- Dispositiu / emulador: S24 FE
