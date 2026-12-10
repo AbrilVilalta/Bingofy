@@ -39,4 +39,4 @@ Guia ràpida per comprovar les funcionalitats obligatòries a l'APK.
 
 | Bingo Inici | Bingo1 | Bingo1.1 |
 |---|---|---|
-| ![Bingo 1](docs/screenshots/bingo1.jpeg) | ![Bingo 2](docs/screenshots/bingo2.jpeg) | ![Bingo 3](docs/screenshots/bingo3.jpeg) |
+| ![Bingo 1](docs/screenshots/bingo1.jpeg) | ![Bingo 2](docs/screenshots/bingo2.jpeg) | ![Bingo 3](docs/screenshots/bingo2,1.jpeg) |
