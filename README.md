@@ -90,11 +90,12 @@ L'APK queda a `android/app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Captures de pantalla
 
-| Inici | Playlist | Crear playlist | Bingo |
+| Inici | Playlist | Crear playlist
 |---|---|---|---|
-| ![Inici](docs/screenshots/home.jpeg) | ![Playlist](docs/screenshots/playlist.jpeg) | ![Crear](docs/screenshots/add.jpeg) | !| Bingo |
-|---|
-| ![Bingo 1](docs/screenshots/bingo.jpeg)<br>![Bingo 2](docs/screenshots/bingo2.jpeg)<br>![Bingo 3](docs/screenshots/bingo3.jpeg) |
+| ![Inici](docs/screenshots/home.jpeg) | ![Playlist](docs/screenshots/playlist.jpeg) | ![Crear](docs/screenshots/add.jpeg) | 
+
+| Bingo |
+| ![Bingo 1](docs/screenshots/bingo1.jpeg)<br>![Bingo 2](docs/screenshots/bingo2.jpeg)<br>![Bingo 3](docs/screenshots/bingo2,1.jpeg) |
 
 ## Documentació addicional
 
