@@ -1,0 +1,7 @@
+{
+  "name": "Bingify",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

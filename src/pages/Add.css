@@ -1,0 +1,228 @@
+
+/* ============================= */
+/* GENERAL */
+/* ============================= */
+
+.add-container {
+  padding: 28px 20px 50px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ============================= */
+/* TITOL */
+/* ============================= */
+
+.add-heading {
+  margin-bottom: 35px;
+}
+
+.add-heading span {
+  color: #888;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.add-heading h1 {
+  color: white;
+  font-size: 1.7rem;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  margin: 10px 0;
+}
+
+.add-heading p {
+  color: #888;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ============================= */
+/* SECCIONS */
+/* ============================= */
+
+.add-section {
+  margin-bottom: 32px;
+}
+
+.add-section h2 {
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+/* ============================= */
+/* EDITOR DE PORTADA */
+/* ============================= */
+
+.cover-editor {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  background: #292929;
+  border-radius: 14px;
+}
+
+.preview-photo {
+  width: 125px;
+  height: 125px;
+  min-width: 125px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.color-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.color-preview span {
+  color: rgba(255,255,255,0.8);
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.cover-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cover-info h3 {
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0 0 7px;
+}
+
+.cover-info p {
+  color: #929292;
+  font-size: 0.75rem;
+  margin: 0 0 12px;
+}
+
+/* ============================= */
+/* BOTÓ CÀMERA */
+/* ============================= */
+
+.camera-button {
+  --background: #414141;
+  --background-hover: #505050;
+  --color: white;
+  --border-radius: 9px;
+  font-size: 0.75rem;
+  margin: 0;
+  height: 36px;
+}
+
+/* Botó "Treure la foto" */
+.remove-photo-button {
+  --background: transparent;
+  --background-hover: rgba(176, 48, 48, 0.15);
+  --color: #e06666;
+  --border-color: #b03030;
+  --border-width: 1px;
+  --border-style: solid;
+  --border-radius: 9px;
+  font-size: 0.75rem;
+  margin: 0;
+  height: 36px;
+}
+
+/* Botó "Canvia el color" */
+.color-button {
+  --background: transparent;
+  --background-hover: #505050;
+  --color: white;
+  --border-color: #414141;
+  --border-width: 1px;
+  --border-style: solid;
+  --border-radius: 9px;
+  font-size: 0.75rem;
+  margin: 0;
+  height: 36px;
+}
+
+/* Que els botons quedin ben col·locats dins de cover-info */
+.cover-info .camera-button,
+.cover-info .remove-photo-button,
+.cover-info .color-button {
+  margin-top: 8px;
+}
+
+.cover-info .camera-button {
+  margin-top: 0;
+}
+
+/* ============================= */
+/* INPUT NOM */
+/* ============================= */
+
+.playlist-input {
+  --background: #292929;
+  --color: white;
+  --placeholder-color: #777;
+  --highlight-color-focused: #b03030;
+  --padding-start: 15px;
+  --padding-end: 15px;
+
+  border-radius: 10px;
+  min-height: 52px;
+  font-size: 0.9rem;
+}
+
+.input-counter {
+  color: #777;
+  text-align: right;
+  font-size: 0.7rem;
+  margin-top: 7px;
+}
+
+/* ============================= */
+/* ERROR */
+/* ============================= */
+
+.add-error {
+  font-size: 0.8rem;
+  margin: 0 0 15px;
+}
+
+/* ============================= */
+/* BOTÓ CREAR */
+/* ============================= */
+
+.create-button {
+  --background: #b03030;
+  --background-hover: #c33b3b;
+  --background-activated: #902525;
+  --color: white;
+  --border-radius: 12px;
+
+  height: 52px;
+  margin: 15px 0 0;
+
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 380px) {
+  .cover-editor {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .preview-photo {
+    width: 105px;
+    height: 105px;
+    min-width: 105px;
+  }
+}

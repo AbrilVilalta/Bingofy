@@ -1,0 +1,23 @@
+.disc-container ion-img {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: 1;
+}
+
+.cover-disc {
+    z-index: 999;
+    width: 140px;
+    border-radius: 50%;
+    transform: rotate(180deg);
+    overflow: hidden;
+    margin: 110px auto;
+}
+
+.cover-disc.play{
+    animation: rotate 15s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}

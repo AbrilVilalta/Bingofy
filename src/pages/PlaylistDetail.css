@@ -1,0 +1,193 @@
+.playlist-detail-content {
+  --background: #202020;
+}
+
+.playlist-detail-container {
+  padding: 24px 18px;
+  color: white;
+}
+
+/* Capçalera de la playlist */
+.playlist-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.playlist-detail-cover {
+  width: 125px;
+  height: 125px;
+  min-width: 125px;
+  border-radius: 14px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.playlist-detail-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.playlist-label {
+  color: #b03030;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.playlist-detail-info h1 {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.playlist-detail-info p {
+  color: #ccc;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.playlist-detail-info .playlist-date {
+  color: #888;
+  font-size: 12px;
+}
+
+/* Separador */
+.playlist-detail-divider {
+  height: 1px;
+  background: #414141;
+  margin: 25px 0;
+}
+
+/* Cançons */
+.playlist-songs-section h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.playlist-songs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.playlist-song-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #292929;
+  border-radius: 12px;
+  padding: 10px;
+  min-width: 0;
+}
+
+.playlist-song-number {
+  color: #888;
+  font-size: 13px;
+  width: 18px;
+  text-align: center;
+}
+
+.playlist-song-cover {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.playlist-song-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.playlist-song-info h3 {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0 0 5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.playlist-song-info p {
+  color: #aaa;
+  font-size: 12px;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.playlist-song-duration {
+  color: #aaa;
+  font-size: 12px;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.playlist-empty {
+  color: #999;
+  text-align: center;
+  padding: 25px 10px;
+  background: #292929;
+  border-radius: 12px;
+}
+
+/* Playlist no trobada */
+.playlist-not-found {
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.playlist-not-found p {
+  color: #aaa;
+}
+
+/* Mòbils petits */
+@media (max-width: 360px) {
+  .playlist-detail-header {
+    gap: 13px;
+  }
+
+  .playlist-detail-cover {
+    width: 100px;
+    height: 100px;
+    min-width: 100px;
+  }
+
+  .playlist-detail-info h1 {
+    font-size: 21px;
+  }
+}
+
+/* Eliminar */
+
+.playlist-delete-button-playlist,
+.playlist-delete-button {
+  --color: #d33b3b;
+  --padding-start: 5px;
+  --padding-end: 5px;
+  margin: 0;
+  min-width: 35px;
+  border: 0;
+}
+
+.playlist-delete-button-playlist ion-icon,
+.playlist-delete-button ion-icon {
+  font-size: 20px;
+}
+
+.playlist-delete-button-playlist {
+  margin-left: auto;
+  align-self: flex-start;
+  flex-shrink: 0;
+}

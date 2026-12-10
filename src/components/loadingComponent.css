@@ -1,0 +1,76 @@
+
+.skeleton-wrapp {
+    margin-top: 15px;
+}
+
+.skeleton-wrapp,
+.skeleton-wrapp ion-list-header,
+.skeleton-wrapp .home-skeleton,
+.skeleton-wrapp .home-skeleton > div {
+  background: #202020 !important;
+  --background: #202020;
+}
+
+.home-skeleton {
+    --sk-base: #3a3a3a;    
+    --sk-shine: #4a4a4a; 
+}
+
+.home-skeleton ion-item {
+  --background: transparent;
+  --border-color: transparent;
+  --inner-border-width: 0;
+}
+
+.home-skeleton ion-skeleton-text,
+ion-list-header ion-skeleton-text {
+  --background: var(--sk-base, #2a2a2a);
+  --background-rgb: 42, 42, 42;
+  background: linear-gradient(
+    90deg,
+    var(--sk-base, #2a2a2a) 25%,
+    var(--sk-shine, #343434) 50%,
+    var(--sk-base, #2a2a2a) 75%
+  );
+  background-size: 200% 100%;
+  border-radius: 6px;
+  opacity: 1;
+}
+
+.home-skeleton .skeleton-cover {
+  border-radius: 8px;
+}
+
+ion-list-header ion-skeleton-text {
+    height: 25px;
+}
+
+.home-skeleton {
+    display: flex;
+}
+
+.song-skeleton {
+  width: 125px;
+}
+
+.skeleton-cover {
+  width: 125px;
+  height: 125px;
+  display: block;
+  margin: 0 0 12px 0;
+}
+
+.song-skeleton h3 {
+  margin: 0 0 12px;
+}
+
+.song-skeleton p {
+  margin: 0 0 8px;
+}
+
+.loading-mitja {
+  height: 120px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+}

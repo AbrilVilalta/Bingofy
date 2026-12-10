@@ -1,0 +1,449 @@
+/* ============================= */
+/* GENERAL */
+/* ============================= */
+
+ion-content,
+ion-page {
+  --background: #202020;
+  --color: white;
+}
+
+ion-toolbar {
+  --background: #292929;
+  --color: white;
+}
+
+ion-content::part(background) {
+  background: #202020;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.toolbar-header {
+  --background: #292929;
+  --color: white;
+  --min-height: 68px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding-left: 12px;
+  height: 68px;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+.header-brand ion-title {
+  position: static;
+  width: auto;
+  flex: 0 0 auto;
+  padding: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-align: left;
+}
+
+/* ============================= */
+/* DISC DE VINIL */
+/* ============================= */
+
+/* Capa del botó: sticky, sense alçada (no mou res del layout)
+   i per sobre de tot el que hi ha al voltant. */
+.disc-controls {
+  position: sticky;
+  top: 0;
+  height: 0;
+  z-index: 1100;
+}
+
+/* Botó play/pause: centrat verticalment sobre el disc.
+   Per moure'l, canvia només el "top". */
+.btn-play {
+  position: absolute;
+  top: calc(50vw / 2 + 20px);
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 64px;
+  height: 64px;
+  margin: 0;
+
+  --padding-start: 0;
+  --padding-end: 0;
+  --background: transparent;
+  --background-activated: transparent;
+  --background-focused: transparent;
+  --background-hover: transparent;
+  --color: white;
+  --box-shadow: none;
+  --ripple-color: transparent;
+}
+
+.btn-play ion-icon {
+  font-size: 3rem;
+}
+
+/* Wrapper del disc: sticky i defineix la mida */
+.disc-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  height: 50vw;
+  max-height: 290px;
+}
+
+/* Només aquest element està girat 180º */
+.disc-container {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  transform: rotate(180deg);
+  background: #202020;
+}
+
+.disc-giratori-home,
+.cover-disc {
+  pointer-events: none;
+  user-select: none;
+}
+
+.disc-fade {
+  position: sticky;
+  top: calc(50vw - 2px);
+  height: 92px;
+  margin-top: -2px;
+  margin-bottom: -90px;
+  z-index: 998;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    #202020 0%,
+    rgba(32,32,32,.85) 22%,
+    rgba(32,32,32,.55) 47%,
+    rgba(32,32,32,.2) 77%,
+    transparent 100%
+  );
+}
+
+/* ============================= */
+/* SECCIONS */
+/* ============================= */
+
+.music-section {
+  margin: 28px 0 38px;
+  padding-left: 20px;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin-bottom: 16px;
+  padding-right: 20px;
+}
+
+.section-title h2 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0;
+  color: white;
+  margin-top: 10px;
+}
+
+.section-title span {
+  font-size: 0.65rem;
+  color: #777;
+  letter-spacing: 1px;
+}
+
+/* ============================= */
+/* LLISTES HORITZONTALS */
+/* ============================= */
+
+.horizontal-list {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-right: 20px;
+  padding-bottom: 8px;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.horizontal-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================= */
+/* TARGETES */
+/* ============================= */
+
+.music-card {
+  position: relative;
+  flex: 0 0 150px;
+  width: 150px;
+  min-width: 150px;
+  text-decoration: none;
+  color: white;
+}
+
+.card-cover {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 11px;
+  background-size: cover;
+  background-position: center;
+  background-color: #363636;
+}
+
+/* BOTÓ PREFERITS */
+
+.card-favorite {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(25, 25, 25, 0.85);
+  color: white;
+  font-size: 23px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.card-favorite.is-favorite {
+  color: #ff526d;
+}
+
+.card-favorite:active {
+  transform: scale(0.85);
+}
+
+/* ============================= */
+/* PLAYLISTS */
+/* ============================= */
+
+.playlist-card {
+  display: block;
+}
+
+.playlist-card .card-cover {
+  margin-bottom: 11px;
+  transition: transform 0.2s ease;
+}
+
+.playlist-card:active .card-cover {
+  transform: scale(0.96);
+}
+
+/* ============================= */
+/* CANÇONS */
+/* ============================= */
+
+.song-cover-container {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin-bottom: 11px;
+}
+
+.song-cover-container .card-cover {
+  width: 100%;
+  height: 100%;
+}
+
+.card-play,
+.card-add {
+  position: absolute;
+  bottom: 8px;
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  background: rgba(25, 25, 25, 0.85);
+  color: white;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-play {
+  right: 8px;
+}
+
+.card-add {
+  left: 8px;
+  font-size: 22px;
+}
+
+.card-play ion-icon {
+  font-size: 18px;
+}
+
+.card-play:active,
+.card-add:active {
+  transform: scale(0.9);
+}
+
+/* ============================= */
+/* TEXTOS DE LES TARGETES */
+/* ============================= */
+
+.card-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 5px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.card-subtitle {
+  font-size: 0.75rem;
+  color: #929292;
+  margin: 0 0 5px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.card-duration {
+  font-size: 0.7rem;
+  color: #666;
+  margin: 0;
+}
+
+.empty-message {
+  color: #999;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+
+/* ============================= */
+/* CERCADOR */
+/* ============================= */
+
+.music-search {
+  --background: #303030;
+  --color: white;
+  --placeholder-color: #929292;
+  --icon-color: #929292;
+  --border-radius: 12px;
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (min-width: 700px) {
+  .music-card {
+    flex-basis: 170px;
+    width: 170px;
+    min-width: 170px;
+  }
+
+  .card-cover,
+  .song-cover-container {
+    width: 170px;
+    height: 170px;
+  }
+}
+
+/* ============================= */
+/* TAB BAR */
+/* ============================= */
+
+ion-tab-bar {
+  --background: #292929;
+  --border: 1px solid #3a3a3a;
+  height: 65px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+ion-tab-button {
+  --color: #888888;
+  --color-selected: #d33b3b;
+  --background: transparent;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+ion-tab-button ion-icon {
+  font-size: 23px;
+  margin-bottom: 3px;
+}
+
+ion-tab-button ion-label {
+  font-size: 11px;
+}
+
+ion-app {
+  background: #202020;
+}
+
+/* ============================= */
+/* BACK BUTTON */
+/* ============================= */
+
+ion-back-button {
+  --color: #d33b3b;
+  --icon-font-size: 25px;
+  --text-color: #d33b3b;
+}
+
+/* ============================= */
+/* ACTION SHEET */
+/* ============================= */
+
+.playlist-action-sheet .action-sheet-group {
+  background: #292929;
+  border-radius: 18px;
+}
+
+.playlist-action-sheet .action-sheet-title {
+  color: #aaaaaa;
+}
+
+.playlist-action-sheet .action-sheet-button {
+  color: white;
+  font-size: 17px;
+}
+
+.playlist-action-sheet .action-sheet-button:not(:last-child) {
+  border-bottom: 1px solid #414141;
+}
+
+.playlist-action-sheet .action-sheet-cancel {
+  color: #d33b3b;
+  font-weight: bold;
+  background: #292929;
+}
+
+.playlist-action-sheet::part(backdrop) {
+  background: #000;
+  opacity: 0.75;
+}

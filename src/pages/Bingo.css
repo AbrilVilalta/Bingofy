@@ -1,0 +1,307 @@
+
+/* ============================= */
+/* GENERAL */
+/* ============================= */
+
+.bingo-container {
+  padding: 28px 20px 50px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ============================= */
+/* CAPÇALERA */
+/* ============================= */
+
+.bingo-heading,
+.bingo-game-heading {
+  margin-bottom: 35px;
+}
+
+.bingo-heading span,
+.bingo-game-heading span,
+.bingo-finished > span {
+  color: #888;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.bingo-heading h1,
+.bingo-game-heading h1,
+.bingo-finished h1 {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin: 10px 0;
+}
+
+.bingo-heading p,
+.bingo-game-heading p,
+.bingo-finished p {
+  color: #929292;
+  font-size: 0.85rem;
+}
+
+/* ============================= */
+/* TITOLS DE SECCIÓ */
+/* ============================= */
+
+.bingo-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin: 28px 0 16px;
+}
+
+.bingo-section-title h2 {
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.bingo-section-title span {
+  color: #777;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+}
+
+/* ============================= */
+/* PLAYLISTS */
+/* ============================= */
+
+.bingo-playlists {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bingo-playlist-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  border: none;
+  border-radius: 13px;
+  background: #292929;
+  color: white;
+}
+
+.bingo-playlist-card:disabled {
+  opacity: 0.4;
+}
+
+.bingo-playlist-cover {
+  width: 75px;
+  height: 75px;
+  min-width: 75px;
+  border-radius: 9px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bingo-playlist-cover span {
+  color: white;
+  font-size: 1.5rem;
+  text-shadow: 0 2px 5px #000;
+}
+
+.bingo-playlist-info h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.bingo-playlist-info p {
+  font-size: 0.75rem;
+  color: #999;
+  margin: 0;
+}
+
+.bingo-empty {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+/* ============================= */
+/* PROGRESS */
+/* ============================= */
+
+.bingo-progress {
+  margin-bottom: 20px;
+}
+
+.bingo-progress > span {
+  font-size: 0.7rem;
+  color: #aaa;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.bingo-progress-bar {
+  height: 5px;
+  background: #393939;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.bingo-progress-bar div {
+  height: 100%;
+  background: #b03030;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* ============================= */
+/* CANÇÓ ACTUAL */
+/* ============================= */
+
+.bingo-current-card {
+  background: #292929;
+  padding: 18px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.bingo-current-cover {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.bingo-song-info > span {
+  color: #888;
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.bingo-song-info h2 {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 9px 0 5px;
+}
+
+.bingo-song-info p {
+  color: #999;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ============================= */
+/* CONTROLS */
+/* ============================= */
+
+.bingo-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 22px;
+}
+
+.bingo-play-button {
+  --background: #b03030;
+  --background-hover: #c33b3b;
+  --border-radius: 10px;
+  --color: white;
+  font-weight: 800;
+  letter-spacing: 1px;
+  height: 48px;
+}
+
+.bingo-next-button {
+  --background: #414141;
+  --background-hover: #505050;
+  --border-radius: 10px;
+  --color: white;
+  font-weight: 700;
+  height: 45px;
+}
+
+.bingo-stop-button {
+  font-size: 0.7rem;
+  margin-top: 10px;
+}
+
+/* ============================= */
+/* CANÇONS JA REPRODUÏDES */
+/* ============================= */
+
+.bingo-played-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.bingo-played-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #292929;
+}
+
+.bingo-played-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.bingo-played-item div {
+  flex: 1;
+  min-width: 0;
+}
+
+.bingo-played-item h3 {
+  color: white;
+  font-size: 0.8rem;
+  margin: 0 0 4px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.bingo-played-item p {
+  color: #888;
+  font-size: 0.7rem;
+  margin: 0;
+}
+
+.bingo-played-item > span {
+  color: #b03030;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* FINAL */
+/* ============================= */
+
+.bingo-finished {
+  text-align: center;
+  padding: 70px 15px;
+}
+
+.bingo-finished-icon {
+  font-size: 5rem;
+  color: #b03030;
+  margin-bottom: 20px;
+}
+
+.bingo-finished p {
+  margin-bottom: 30px;
+}
